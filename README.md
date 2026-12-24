@@ -2,6 +2,8 @@
 
 # Upgrade X-Ray for npm and PyPI dependency updates
 
+**Upgrade X-Ray is retiring on January 7, 2027.** We plan to unpublish `cybernative-ai/upgrade-xray` from Apify after 11:05 UTC that day. Workflows that use the default Actor will then stop receiving reports. Before then, remove the Action from your workflow or set its `actor` input to your own compatible copy.
+
 **In seconds, at $0.02 per package diff or $0.25 per lockfile report, see what a dependency update really changes in its published npm or PyPI files (new install scripts; new network, shell or eval calls; removed exports; new dependencies) without installing it.**
 
 When a pull request changes a lockfile or a pip requirements file (a Dependabot or Renovate update, or your own), this Action sends the old and new lockfile to [Upgrade X-Ray](https://apify.com/cybernative-ai/upgrade-xray) on Apify and posts the result as one pull-request comment. For every package that changed, the comment shows:
