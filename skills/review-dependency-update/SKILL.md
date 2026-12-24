@@ -5,6 +5,8 @@ description: Review an npm or PyPI dependency update (Dependabot or Renovate pul
 
 # Review a dependency update with Upgrade X-Ray
 
+**Hosted Upgrade X-Ray is retiring on January 7, 2027.** We plan to unpublish `cybernative-ai/upgrade-xray` from Apify after 11:05 UTC that day. This skill calls it directly through the API or MCP. Before then, remove the skill or update it to use your own compatible Actor. If no report comes back, tell the user the update was not checked.
+
 Upgrade X-Ray compares the published npm or PyPI files of the old and new version without installing or running them. It reports new install scripts, new network, shell or eval calls, high-risk indicators (obfuscation, credential reads, token theft, self-publishing), removed functions and new dependencies. It is an Apify Actor (`cybernative-ai/upgrade-xray`) and is paid per call in the user's Apify account: $0.02 per package, $0.25 per lockfile report.
 
 ## When to use it
